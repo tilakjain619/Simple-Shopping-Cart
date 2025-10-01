@@ -1,0 +1,9 @@
+.products-container {
+    display: grid;
+    justify-items: center;
+    gap: 1.5rem 7px;
+    width: min(1300px, 100%);
+    margin: 0 auto;
+    margin-top: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
